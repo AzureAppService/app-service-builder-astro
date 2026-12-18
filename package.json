@@ -14,6 +14,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "astro": "^7.4.14"
+    "astro": "^7.5.1"
   }
 }
